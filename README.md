@@ -1,18 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d0221,50:6a0dad,100:0d0221&amp;height=280&amp;section=header&amp;text=Atif%20Ali&amp;fontSize=70&amp;fontColor=ffffff&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=AI%20%26%20ML%20Engineer%20%7C%20Entrepreneur%20%7C%20Technology%20Builder&amp;descAlignY=55&amp;descSize=18" width="100%"/>
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                      HERO HEADER BANNER                        -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-<br/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=300&section=header&text=Atif%20Ali&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=🤖%20AI%20%26%20ML%20Engineer%20%20✦%20%20💧%20Entrepreneur%20%20✦%20%20🚀%20Technology%20Builder&descAlignY=58&descSize=17&descColor=d8b4fe" width="100%"/>
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                       TYPING ANIMATION                         -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=24&amp;duration=3000&amp;pause=900&amp;color=A06CD5&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=Building+Intelligent+Systems+with+AI;Machine+Learning+%7C+Python+%7C+Data+Analytics;Entrepreneur+%7C+Founder+of+BESPOKE+AQUA;Turning+Ideas+Into+Real-World+Products;B.Tech+AI+%26+ML+Student+%7C+Jodhpur%2C+India" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=1000&color=A78BFA&background=00000000&center=true&vCenter=true&multiline=false&width=750&lines=👨‍💻+Building+Intelligent+AI+Systems+%7C+Jodhpur%2C+India;🎓+B.Tech+AI+%26+ML+%40+LMCST+Jodhpur;💧+Founder+of+BESPOKE+AQUA+Water+Brand;🧠+Turning+Data+Into+Decisions+%26+Ideas+Into+Products;🌱+Open+to+Internships+%26+Collaborations" alt="Typing SVG" />
 </a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=Atif7788&amp;label=Profile%20Views&amp;color=6a0dad&amp;style=for-the-badge" alt="profile views"/>
-<img src="https://img.shields.io/github/followers/Atif7788?label=Followers&amp;style=for-the-badge&amp;color=6a0dad" alt="followers"/>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Opportunities-success?style=for-the-badge&amp;color=A06CD5" alt="status"/>
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                        PROFILE BADGES                          -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+[![Profile Views](https://komarev.com/ghpvc/?username=Atif7788&label=👁️%20Profile%20Views&color=7c3aed&style=for-the-badge)](https://github.com/Atif7788)
+[![GitHub Followers](https://img.shields.io/github/followers/Atif7788?label=🤝%20Followers&style=for-the-badge&color=6d28d9)](https://github.com/Atif7788)
+[![Open to Work](https://img.shields.io/badge/🟢%20Open%20to-Internships-4ade80?style=for-the-badge)](mailto:atifaly59@gmail.com)
+[![Location](https://img.shields.io/badge/📍%20Jodhpur-Rajasthan%2C%20India-f59e0b?style=for-the-badge)](https://github.com/Atif7788)
 
 </div>
 
@@ -20,347 +31,484 @@
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         ABOUT ME                               -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
 ## 🧠 About Me
 
+<img align="right" width="340" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
 ```python
+#!/usr/bin/env python3
+# ─────────────────────────────────────────────
+#   Atif Ali  |  AI & ML Engineer in the Making
+# ─────────────────────────────────────────────
+
 class AtifAli:
-    def __init__(self):
-        self.name        = "Atif Ali"
-        self.role        = "AI & ML Engineer | Entrepreneur"
-        self.education   = "B.Tech — Artificial Intelligence & Machine Learning"
-        self.college     = "Lachoo Memorial College of Science & Technology"
-        self.location    = "Jodhpur, Rajasthan, India 🇮🇳"
-        self.focus       = [
-            "Artificial Intelligence", "Machine Learning",
-            "Python Development",      "Data Analytics",
-            "Business Automation",     "Startup Building"
-        ]
-        self.mission     = "Build AI-powered products that solve real-world problems"
-        self.venture     = "Founder @ BESPOKE AQUA 💧"
+    name       = "Atif Ali"
+    role       = ["AI Engineer", "ML Developer", "Entrepreneur"]
+    education  = "B.Tech — AI & ML @ LMCST Jodhpur"
+    location   = "Jodhpur, Rajasthan, India 🇮🇳"
+    email      = "atifaly59@gmail.com"
+    venture    = "Founder — BESPOKE AQUA 💧"
 
-    def current_status(self):
-        return "Learning, Building & Launching — one commit at a time 🚀"
+    skills = {
+        "AI/ML"   : ["Machine Learning", "Data Analytics", "Data Viz"],
+        "Code"    : ["Python", "JavaScript", "SQL"],
+        "Tools"   : ["Git", "VS Code", "Jupyter", "Canva"],
+        "Mindset" : ["Product Thinking", "Entrepreneurship", "Problem Solving"]
+    }
 
-me = AtifAli()
-print(me.current_status())
-` ` `
+    mission = "Build AI-powered products that solve real problems 🚀"
 
-I'm an **AI & Machine Learning undergraduate** passionate about the intersection of **intelligent systems** and **real-world product building**. I don't just study AI — I build projects, automate solutions, and launch ventures that create genuine impact.
+    def say_hello(self):
+        print(f"Hey! I'm {self.name}. Let's build something amazing.")
 
-My goal: become a **world-class AI Engineer and Technology Entrepreneur** — while still in college.
+AtifAli().say_hello()
+# → Hey! I'm Atif Ali. Let's build something amazing.
+```
 
 <br/>
 
+I'm an **AI & Machine Learning undergraduate** obsessed with turning data into decisions and ideas into real products. I combine the analytical mindset of an **AI engineer** with the hustle of an **entrepreneur** — currently studying at LMCST Jodhpur while running my own brand.
+
+My goal: ship **impactful AI-powered products** and launch **technology startups** that matter — while still in college.
+
+<br clear="right"/>
+
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                       CURRENT FOCUS                            -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 ## 🎯 Current Focus
 
-` ` `
-🔭  Building AI-powered projects & data-driven solutions
-🌱  Deepening expertise in Machine Learning & Python
-👯  Looking to collaborate on Open Source AI projects
-💬  Ask me about: AI, ML, Python, Data Analytics, Business Automation
-📫  Reach me at: atifaly59@gmail.com
-🚀  Founder of BESPOKE AQUA — a customized packaged water brand
-⚡  Fun fact: I think about AI solutions even while running a water business!
-` ` `
+<table>
+<tr>
+<td>
 
-<br/>
+```
+🔭  Building AI & ML projects that solve real problems
+🌱  Deep-diving into Machine Learning & Python ecosystem
+👯  Looking to collaborate on Open Source AI projects
+💬  Ask me about: AI, ML, Python, Data Analytics, Startups
+📫  Contact: atifaly59@gmail.com
+🏆  Founder: BESPOKE AQUA — Customized Water Brand
+⚡  Fun Fact: I analyze data AND run a water brand simultaneously!
+🎯  Goal: World-Class AI Engineer & Tech Entrepreneur
+```
+
+</td>
+</tr>
+</table>
 
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         EDUCATION                              -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 ## 🎓 Education
 
 <div align="center">
 
-| 🏛️ Institution | 📚 Degree | 🎯 Specialization | 📍 Location |
-|---|---|---|---|
-| Lachoo Memorial College of Science &amp; Technology | B.Tech | Artificial Intelligence &amp; Machine Learning | Jodhpur, Rajasthan |
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                                                                     │
+│   🏛️  Lachoo Memorial College of Science & Technology              │
+│       Jodhpur, Rajasthan, India                                     │
+│                                                                     │
+│   📚  Bachelor of Technology  (B.Tech)                             │
+│   🤖  Specialization: Artificial Intelligence & Machine Learning    │
+│   📍  Location: Jodhpur, Rajasthan                                 │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
 
 </div>
 
-<br/>
-
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                     ENTREPRENEUR JOURNEY                        -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 ## 💼 Entrepreneur Journey
 
 <div align="center">
 
-### 💧 BESPOKE AQUA — Founder
+### 💧 BESPOKE AQUA — Founder & CEO
+
+<img src="https://img.shields.io/badge/Status-Active%20%26%20Growing-4ade80?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Industry-FMCG%20%26%20Branding-7c3aed?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Founded-Jodhpur%2C%20Rajasthan-f59e0b?style=for-the-badge"/>
 
 </div>
 
-> *"Where Technology Meets Hydration"*
-
-**BESPOKE AQUA** is a customized packaged drinking water brand that provides **personalized bottled water solutions** for businesses and events across Rajasthan.
-
-**Who We Serve:**
-
-| 🍽️ Restaurants | ☕ Cafes | 🏨 Hotels | 🎉 Events | 🏢 Businesses |
-|---|---|---|---|---|
-
-**What makes it unique:**
-- ✅ Fully personalized branding on every bottle
-- ✅ Technology-driven order management
-- ✅ Professional B2B solutions
-- ✅ Built from the ground up as a student entrepreneur
-
-> *Combining branding, technology, and entrepreneurship to solve everyday business problems.*
-
 <br/>
 
+> *"Where Technology Meets Hydration — Every Drop, Uniquely Yours."*
+
+**BESPOKE AQUA** is a personalized packaged drinking water brand delivering **custom-branded bottled water solutions** for businesses and events across Rajasthan. As a student entrepreneur, I built this brand from the ground up — combining marketing, branding, and operational thinking.
+
+<div align="center">
+
+| 🍽️ Restaurants | ☕ Cafes | 🏨 Hotels | 🎉 Events | 🏢 Corporates |
+|:---:|:---:|:---:|:---:|:---:|
+| Custom Labels | Branded Bottles | Premium Solutions | Event Packages | B2B Deals |
+
+</div>
+
+**What I bring from entrepreneurship to tech:**
+- 🧩 **Product Thinking** — building for real users, not just for fun
+- 📊 **Data-Driven Decisions** — using analytics even in my own business
+- 🎯 **Execution Mindset** — from idea to shipped product
+- 🤝 **Client Relations** — communication, trust, and delivery
+
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         TECH STACK                             -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Languages
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&amp;logo=python&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white"/>
+### 💻 Languages
+
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
 </p>
 
-### 🤖 AI &amp; Machine Learning
-<p>
-<img src="https://img.shields.io/badge/Machine_Learning-A06CD5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Analysis-6a0dad?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Data_Visualization-9b59b6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&amp;logo=scikit-learn&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&amp;logo=pandas&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&amp;logo=numpy&amp;logoColor=white"/>
+### 🤖 AI & Data Science
+
+<p align="center">
+<img src="https://img.shields.io/badge/Machine%20Learning-7C3AED?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Data%20Analytics-6D28D9?style=for-the-badge&logo=tableau&logoColor=white"/>
 </p>
 
 ### 🌐 Web Development
-<p>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&amp;logo=html5&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&amp;logo=css3&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=black"/>
+
+<p align="center">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
 </p>
 
-### 🔧 Tools &amp; Platforms
-<p>
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&amp;logo=git&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&amp;logo=visual-studio-code&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&amp;logo=canva&amp;logoColor=white"/>
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white"/>
+### 🔧 Tools & Platforms
+
+<p align="center">
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white"/>
+<img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
+<img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black"/>
 </p>
 
-### 💡 Professional Skills
-<p>
-<img src="https://img.shields.io/badge/Problem_Solving-4B0082?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Entrepreneurship-6a0dad?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Product_Thinking-A06CD5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Branding_%26_Marketing-9b59b6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Team_Collaboration-8E44AD?style=for-the-badge"/>
-</p>
+### 🧠 Professional Skills
 
-<br/>
+<p align="center">
+<img src="https://img.shields.io/badge/Problem%20Solving-4B0082?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Entrepreneurship-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Product%20Thinking-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Branding%20%26%20Marketing-8B5CF6?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Team%20Collaboration-A78BFA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Business%20Automation-5B21B6?style=for-the-badge"/>
+</p>
 
 ---
 
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                      FEATURED PROJECTS                         -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
 ## 🚀 Featured Projects
+
+<div align="center">
 
 <table>
 <tr>
+
 <td width="50%" valign="top">
 
-### 🏫 [AI Cafeteria Crowd Prediction](https://github.com/Atif7788/ai-cafeteria-crowd-prediction)
-**Smart AI system for campus crowd forecasting**
+<h3>🏫 AI Cafeteria Crowd Prediction</h3>
+<a href="https://github.com/Atif7788/ai-cafeteria-crowd-prediction">
+<img src="https://img.shields.io/badge/View%20Project-7C3AED?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-Predicts cafeteria occupancy using Machine Learning to help students and staff plan better.
+**ML-powered campus crowd forecasting system**
 
-- 🤖 ML-Based Crowd Pattern Recognition
+Predicts cafeteria occupancy patterns to help students and staff plan their visits smartly.
+
+- 🤖 Supervised ML Model for Pattern Recognition
 - 📊 Real-Time Occupancy Dashboard
-- 📈 Data-Driven Insights and Analytics
-- 🎯 Actionable Predictions for Campus Management
+- 📈 Historical Data Trend Analysis
+- 🎯 Actionable Predictions for Campus Admins
 
-`Python` `Machine Learning` `Data Analytics`
+`Python` `scikit-learn` `Pandas` `Data Analytics`
 
 </td>
+
 <td width="50%" valign="top">
 
-### 📦 [Smart Inventory Management Dashboard](https://github.com/Atif7788/smart-inventory-dashboard)
-**Intelligent dashboard for business inventory control**
+<h3>📦 Smart Inventory Dashboard</h3>
+<a href="https://github.com/Atif7788/smart-inventory-dashboard">
+<img src="https://img.shields.io/badge/View%20Project-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-A smart solution to track, manage, and optimize inventory operations efficiently.
+**Intelligent inventory control for modern businesses**
+
+A smart dashboard to track, manage, and optimize business inventory with real-time insights.
 
 - 📊 Real-Time Inventory Tracking
 - 📉 Low-Stock Alert System
 - 📈 Analytics and Reporting Module
 - 🔄 Business Automation Integration
 
-`Python` `JavaScript` `Data Analytics`
+`Python` `JavaScript` `SQL` `Data Analytics`
 
 </td>
+
 </tr>
 <tr>
+
 <td width="50%" valign="top">
 
-### 🤖 [AI and ML Learning Projects](https://github.com/Atif7788/ai-ml-projects)
-**Collection of hands-on AI/ML implementations**
+<h3>🤖 AI & ML Learning Projects</h3>
+<a href="https://github.com/Atif7788/ai-ml-projects">
+<img src="https://img.shields.io/badge/View%20Project-5B21B6?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-A curated collection of Machine Learning projects built while mastering the fundamentals.
+**Hands-on collection of ML implementations**
 
-- 🧠 Supervised and Unsupervised Learning Models
-- 📊 Data Preprocessing Pipelines
-- 📉 Model Evaluation and Visualization
-- 📚 Well-documented Learning Resources
+A well-documented set of ML projects built while mastering the fundamentals of AI.
 
-`Python` `scikit-learn` `Pandas` `NumPy`
+- 🧠 Supervised & Unsupervised Learning Models
+- 📊 Data Preprocessing & Feature Engineering
+- 📉 Model Evaluation & Visualization
+- 📚 Clean, Readable, Beginner-Friendly Code
+
+`Python` `scikit-learn` `NumPy` `Matplotlib`
 
 </td>
+
 <td width="50%" valign="top">
 
-### ⚙️ [Business Automation Solutions](https://github.com/Atif7788/business-automation)
-**Python-powered automation for modern businesses**
+<h3>⚙️ Business Automation Solutions</h3>
+<a href="https://github.com/Atif7788/business-automation">
+<img src="https://img.shields.io/badge/View%20Project-4C1D95?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-Streamlining repetitive business tasks using Python and AI-powered automation.
+**Python-powered automation for real businesses**
+
+Scripts and tools that automate repetitive business workflows, saving time and money.
 
 - ⚡ Workflow Automation Scripts
 - 📧 Automated Reporting Systems
 - 🔧 Data Processing Pipelines
-- 💼 Business Intelligence Tools
+- 💼 Business Intelligence Dashboards
 
-`Python` `Automation` `Data Analytics`
+`Python` `Automation` `SQL` `Data Analytics`
 
 </td>
+
 </tr>
 </table>
 
-<div align="center">
+<br/>
 
-[![View All Projects](https://img.shields.io/badge/View_All_Projects-6a0dad?style=for-the-badge&amp;logo=github&amp;logoColor=white)](https://github.com/Atif7788?tab=repositories)
+[![View All Projects](https://img.shields.io/badge/🗂️%20View%20All%20Repositories-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atif7788?tab=repositories)
 
 </div>
 
-<br/>
-
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                       GITHUB STATS                             -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Atif7788&amp;show_icons=true&amp;theme=radical&amp;hide_border=true&amp;bg_color=0d0221&amp;title_color=A06CD5&amp;icon_color=A06CD5&amp;text_color=c9d1d9&amp;count_private=true" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Atif7788&amp;theme=radical&amp;hide_border=true&amp;background=0d0221&amp;stroke=A06CD5&amp;ring=6a0dad&amp;fire=A06CD5&amp;currStreakLabel=A06CD5" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Atif7788&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d001a&title_color=a78bfa&icon_color=7c3aed&text_color=e2e8f0&count_private=true&border_radius=12" width="48%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Atif7788&theme=tokyonight&hide_border=true&background=0d001a&stroke=7c3aed&ring=a78bfa&fire=f59e0b&currStreakLabel=a78bfa&border_radius=12" width="48%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atif7788&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0d0221&amp;title_color=A06CD5&amp;text_color=c9d1d9" width="49%"/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Atif7788&amp;theme=react-dark&amp;hide_border=true&amp;bg_color=0d0221&amp;color=A06CD5&amp;line=6a0dad&amp;point=ffffff" width="49%"/>
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atif7788&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d001a&title_color=a78bfa&text_color=e2e8f0&border_radius=12&langs_count=8" width="48%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Atif7788&theme=tokyo-night&hide_border=true&bg_color=0d001a&color=a78bfa&line=7c3aed&point=f59e0b&area=true&area_color=7c3aed" width="48%"/>
+
+<br/><br/>
+
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Atif7788&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                     CONTRIBUTION SNAKE                         -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## 🐍 Contribution Activity
 
 <div align="center">
 
-[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Atif7788&amp;theme=radical&amp;no-frame=true&amp;margin-w=10&amp;row=1&amp;column=7)](https://github.com/ryo-ma/github-profile-trophy)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atif7788/Atif7788/output/github-contribution-grid-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Atif7788/Atif7788/output/github-contribution-grid-snake.svg"/>
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/Atif7788/Atif7788/output/github-contribution-grid-snake-dark.svg"/>
+</picture>
 
 </div>
 
-<br/>
-
 ---
 
-## 🗺️ Learning Journey
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                      LEARNING JOURNEY                          -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-` ` `
-2023 ── Started B.Tech in AI & ML at LMCST Jodhpur
-  │      Explored Python, Programming Fundamentals & Math for AI
-  │
-2024 ── Dove into Machine Learning, Data Analytics & Web Dev
-  │      Founded BESPOKE AQUA — first entrepreneurial venture 💧
-  │
-2025 ── Built AI Cafeteria Prediction System & Inventory Dashboard
-  │      Exploring Business Automation & Open Source Projects
-  │
-Now  ── Targeting AI/ML Internships & Open Source Contributions
-  ▼      Goal: World-Class AI Engineer & Tech Entrepreneur 🎯
-` ` `
-
-<br/>
-
----
-
-## 🏆 Achievements
+## 🗺️ My Journey
 
 <div align="center">
 
-🎓 **B.Tech Student** — Artificial Intelligence &amp; Machine Learning, LMCST Jodhpur
-
-💧 **Founder** — BESPOKE AQUA, a customized packaged water brand
-
-🤖 **Built** — AI Cafeteria Crowd Prediction System using Machine Learning
-
-📊 **Developed** — Smart Inventory Management Dashboard
-
-⚡ **Active Learner** — Continuously building and shipping real-world AI projects
-
-🌍 **Entrepreneur** — Combining technology and branding to solve business problems
+```
+         🌱 2023                    🚀 2024                    🔥 2025                   🎯 NOW
+          │                          │                          │                          │
+  ┌───────┴───────┐          ┌───────┴───────┐          ┌───────┴───────┐          ┌───────┴───────┐
+  │  Started      │          │  Dove Into    │          │  Built Real   │          │  Targeting    │
+  │  B.Tech AI/ML │   ──►    │  ML & Python  │   ──►    │  AI Projects  │   ──►    │  Internships  │
+  │  @ LMCST      │          │  Data Science │          │  Launched     │          │  Open Source  │
+  │  Jodhpur      │          │  Web Dev      │          │  BESPOKE AQUA │          │  AI Startups  │
+  └───────────────┘          └───────────────┘          └───────────────┘          └───────────────┘
+```
 
 </div>
 
-<br/>
+---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                        ACHIEVEMENTS                            -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## 🏆 Achievements & Milestones
+
+<div align="center">
+
+|  | Achievement | Details |
+|:---:|---|---|
+| 🎓 | **B.Tech in AI & ML** | Lachoo Memorial College of Science & Technology, Jodhpur |
+| 💧 | **Founded BESPOKE AQUA** | Customized packaged water brand serving businesses across Rajasthan |
+| 🤖 | **AI Cafeteria System** | Built ML-based crowd prediction system for campus management |
+| 📊 | **Smart Inventory Dashboard** | Built data-driven inventory management solution |
+| ⚡ | **Business Automation** | Developed Python tools automating real business workflows |
+| 🌍 | **Active GitHub Builder** | Continuously shipping AI/ML projects and learning in public |
+
+</div>
 
 ---
 
-## 🎲 Fun Facts About Me
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                         CAREER GOALS                           -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
-- 🧠 I design **business solutions** before I write a single line of code
-- ☕ My best ideas come during late-night coding sessions
-- 🛠️ I'd rather build an AI system than buy an off-the-shelf SaaS tool
-- 💧 I run a water brand AND study AI — because why not do both?
-- 🌌 Long-term goal: build an AI startup used by millions across India
+## 🎯 Career Goals
 
-<br/>
+<div align="center">
+
+```
+🤖  Become a highly skilled AI Engineer
+🛠️  Build impactful AI-powered products used by thousands
+🚀  Launch successful technology startups from Jodhpur
+🌍  Contribute meaningfully to Open Source AI
+📚  Learn continuously — never stop shipping, never stop growing
+```
+
+</div>
 
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                          FUN FACTS                             -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
+
+## ⚡ Fun Facts
+
+- 🧠 I design the **solution architecture** before writing a single line of code
+- 💧 I run a **water brand** and study **AI** simultaneously — balance is a superpower
+- ☕ My best ML model ideas come at **2 AM** with coffee
+- 🛠️ I'd rather build an AI tool from scratch than use an off-the-shelf one
+- 🌌 Long-term vision: build an **AI startup** that changes how India does business
+
+---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                        CONNECT WITH ME                         -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/atif-ali-61050732b">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white"/>
-</a>
-<a href="mailto:atifaly59@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white"/>
-</a>
-<a href="https://github.com/Atif7788">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white"/>
-</a>
+<br/>
 
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Atif%20Ali-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atif-ali-61050732b)
+[![Gmail](https://img.shields.io/badge/Gmail-atifaly59%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:atifaly59@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Atif7788-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Atif7788)
 
 <br/>
 
+> 💬 *Always open to discussing AI, ML, entrepreneurship, or collaboration ideas!*
+
+</div>
+
 ---
 
-## 💭 Words I Live By
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                      INSPIRATIONAL QUOTE                       -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-### *"The best way to predict the future is to build it."*
-
-### *"An entrepreneur jumps off a cliff and builds the plane on the way down."*
-
-</div>
+## 💭 Words I Build By
 
 <br/>
 
+> ### *"The best way to predict the future is to build it."*
+> — **Alan Kay**
+
+<br/>
+
+> ### *"An entrepreneur is someone who jumps off a cliff and builds the plane on the way down."*
+> — **Reid Hoffman**
+
+</div>
+
 ---
+
+<!-- ═══════════════════════════════════════════════════════════════ -->
+<!--                          FOOTER                                -->
+<!-- ═══════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0d0221,50:6a0dad,100:0d0221&amp;height=150&amp;section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=160&section=footer&text=Thanks%20for%20visiting!&fontSize=28&fontColor=d8b4fe&animation=twinkling&fontAlignY=65" width="100%"/>
 
-**⭐ If my work inspires you, consider starring my repositories!**
+<br/>
 
-*Made with ❤️ from Jodhpur, Rajasthan, India 🇮🇳*
+**⭐ If my work inspires you — drop a star on my repos!**
+
+*Crafted with ❤️ from Jodhpur, Rajasthan, India 🇮🇳 | Atif Ali © 2025*
 
 </div>
-```
-
-**What I fixed:** Every `&` inside `src="..."` and `href="..."` attributes was changed to `&amp;`. This is required because GitHub READMEs render as XML-strict HTML, so bare `&` in attributes causes a parse error. The backtick code blocks and plain text `&` characters are fine as-is.
